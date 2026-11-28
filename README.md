@@ -5,7 +5,7 @@ I am an IT Professional and a passionate coder returning to programming as a hob
 ---
 
 ### 💼 Professional Background
-Currently working as an **IT Technician in the hospitality industry**, managing complex property environments. My day-to-day infrastructure and systems expertise includes:
+Currently working as an **IT Supervisor in the hospitality industry**, managing complex property environments. My day-to-day infrastructure and systems expertise includes:
 * **Core Infrastructure:** Advanced Networking, Wi-Fi architectures, and secure CCTV systems management.
 * **Systems Administration:** Windows Server administration and Active Directory lifecycle management.
 * **Hospitality Tech:** Specialized hands-on handling of Point of Sale (POS) and Hotel Management Systems (HMS).
